@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Licences",
+    "path": "/tenant/reports/list-licenses",
+    "icon": "Assignment"
+  },
+  {
+    "label": "Optimization",
+    "path": "/tenant/reports/list-licenses/optimization",
+    "icon": "BarChart"
+  },
+  {
+    "label": "Changes",
+    "path": "/tenant/reports/list-licenses/changes",
+    "icon": "History"
+  },
+  {
+    "label": "Pricing",
+    "path": "/tenant/reports/list-licenses/pricing",
+    "icon": "Sell"
+  }
+]
